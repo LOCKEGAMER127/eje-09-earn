@@ -10,7 +10,7 @@ import { JwtModule } from '@nestjs/jwt';
     TypeOrmModule.forFeature([User]),
     JwtModule.register({
       global: true,
-      secret: 'clave secreata loooooccco',
+      secret: process.env.JWT_SECRET,//'clave secreata loooooccco',
       signOptions: { expiresIn: '1m' },
     })
   ],
